@@ -1,308 +1,400 @@
-::: {align="center"}
-# 🔻 LINKDOWN
-
-### MEDIA DOWNLOADER • WINDOWS DESKTOP
-
-**A focused desktop experience for managing supported media downloads.**
-
-`<br>`{=html}
-
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%2B-111827?style=for-the-badge&logo=windows&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![UI](https://img.shields.io/badge/UI-PyQt6-41CD52?style=for-the-badge)
-![Status](https://img.shields.io/badge/Project-LINKDOWN-B5121B?style=for-the-badge)
-
-`<br>`{=html}
-
-[Features](#-features) · [Installation](#-installation) ·
-[Usage](#-usage) · [Build](#-build-for-windows) ·
-[Troubleshooting](#-troubleshooting)
-:::
-
-------------------------------------------------------------------------
-
-## ⬇️ Download for Windows
-
-**Want to use LINKDOWN without installing Python?** Download the ready-to-run Windows application:
-
-[**Download LINKDOWN v1.0.0 (Windows EXE)**](https://github.com/erenyeager94/LINKDOWN/releases/latest)
-
-[View all releases](https://github.com/erenyeager94/LINKDOWN/releases)
-
-The green **Code → Download ZIP** option downloads the project source code, not the ready-to-run application. For the app, use the Release link above.
-
-## ✦ About
-
-**LINKDOWN** is a Windows desktop application built with **Python** and
-**PyQt6**. Its custom black-and-neon-red HUD interface brings download
-controls, progress information, activity logs, a speed graph, and
-output-folder access into one workspace.
-
-It uses `yt-dlp` for supported platforms and built-in handling for
-supported direct media links.
-
-> \[!IMPORTANT\] Use LINKDOWN only for content you own, have permission
-> to download, or are otherwise legally entitled to save. Respect
-> copyright, privacy, platform terms, and access restrictions. The
-> application does not grant permission to download content.
-
-## ⚡ Features
-
-  -----------------------------------------------------------------------
-  Area                                What it offers
-  ----------------------------------- -----------------------------------
-  **Sources**                         Supported YouTube videos, Shorts,
-                                      playlists and Mix/Radio lists;
-                                      supported Instagram and Pinterest
-                                      media; direct image, video and file
-                                      URLs
-
-  **Download modes**                  Video or audio-only
-
-  **Quality**                         Automatic selection and maximum
-                                      height options up to 2160p
-
-  **Progress**                        Progress, speed and estimated time
-                                      remaining when provided by the
-                                      source
-
-  **Controls**                        Pause/stop controls; direct-file
-                                      resume when the server supports it
-
-  **Workspace**                       Output-folder selection, file
-                                      browsing, activity logs and a live
-                                      speed graph
-
-  **Interface**                       Dark HUD-inspired layout with
-                                      neon-red accents
-
-  **Media processing**                Optional FFmpeg support for merging
-                                      separate audio and video streams
-  -----------------------------------------------------------------------
-
-*Source availability varies by website, URL, region, login requirements
-and the installed `yt-dlp` version. Some platform features may stop
-working when a website changes.*
-
-## 🖥️ Screenshots
+<!--
+  LINKDOWN — Main Project Documentation
+  Keep project information, screenshots, setup, build and release notes in this file.
+-->
 
 <div align="center">
-  <img src="docs/screenshots/screenshots-1.png" alt="LINKDOWN main application window" width="850">
-  <p><em>LINKDOWN main interface</em></p>
+
+# 🔻 LINKDOWN
+
+### MEDIA DOWNLOADER · WINDOWS DESKTOP
+
+**One focused workspace. Multiple supported media sources.**
+
+A dark HUD-inspired desktop downloader built with Python, PyQt6 and yt-dlp.
+
+<br>
+
+[![Windows](https://img.shields.io/badge/OS-Windows%2010%2B-111827?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PyQt6](https://img.shields.io/badge/GUI-PyQt6-41CD52?style=for-the-badge)](https://pypi.org/project/PyQt6/)
+[![yt-dlp](https://img.shields.io/badge/Engine-yt--dlp-8A2BE2?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp)
+[![Release](https://img.shields.io/github/v/release/erenyeager94/LINKDOWN?style=for-the-badge&color=B5121B)](https://github.com/erenyeager94/LINKDOWN/releases/latest)
+
+<br>
+
+[⬇️ Download for Windows](https://github.com/erenyeager94/LINKDOWN/releases/latest) ·
+[📸 Screenshots](#-screenshots) ·
+[✨ Features](#-features) ·
+[🛠️ Setup](#-run-from-source) ·
+[📦 Build](#-build-the-exe) ·
+[❓ FAQ](#-troubleshooting)
+
 </div>
 
-| Screenshot 2 | Screenshot 3 |
+---
+
+## ⬇️ Download LINKDOWN
+
+<div align="center">
+
+### **LINKDOWN v1.0.0 — Windows**
+
+Get the ready-to-run application. Python setup is not required for the packaged EXE.
+
+[![Download LINKDOWN.exe](https://img.shields.io/badge/DOWNLOAD-LINKDOWN.exe-B5121B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/erenyeager94/LINKDOWN/releases/latest)
+
+**[Open Latest Release & Download LINKDOWN.exe](https://github.com/erenyeager94/LINKDOWN/releases/latest)**
+
+</div>
+
+1. Open the Latest Release page.
+2. Under **Assets**, download `LINKDOWN.exe`.
+3. Open the downloaded file on Windows.
+4. Choose your options and output folder inside LINKDOWN.
+
+> **Important:** GitHub's green **Code → Download ZIP** button downloads the source-code snapshot. It is not the compiled Windows application. To download the app, use the **Releases** link above.
+
+---
+
+## ✦ About the project
+
+**LINKDOWN** is a Windows desktop media-downloader application created with **Python** and **PyQt6**. It combines URL input, download settings, progress information, activity logs and output-folder access in a custom dark interface with neon-red HUD styling.
+
+The application uses **yt-dlp** for supported websites and its own handling for supported direct media links. Website compatibility can change over time and is not guaranteed for every URL, account, region or media format.
+
+### Project highlights
+
+- A custom desktop interface with a dark HUD-inspired look.
+- Video and audio-only download modes where supported.
+- Quality selection for supported video sources.
+- Progress, transfer speed and estimated time when the source provides them.
+- Download controls and activity messages.
+- A selectable output folder.
+- Optional FFmpeg integration for merging separate audio and video streams.
+- A packaged Windows executable for easier sharing.
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+
+### Main application
+
+<img src="docs/screenshots/screenshots-1.png" alt="LINKDOWN main application interface" width="900">
+
+*LINKDOWN desktop interface*
+
+</div>
+
+| Download workspace | Application view |
 |:---:|:---:|
-| ![LINKDOWN screenshot 2](docs/screenshots/screenshots-2.png) | ![LINKDOWN screenshot 3](docs/screenshots/screenshots-3.png) |
+| <img src="docs/screenshots/screenshots-2.png" alt="LINKDOWN screenshot 2" width="440"> | <img src="docs/screenshots/screenshots-3.png" alt="LINKDOWN screenshot 3" width="440"> |
+| <img src="docs/screenshots/screenshots-4.png" alt="LINKDOWN screenshot 4" width="440"> | <img src="docs/screenshots/screenshots-5.png" alt="LINKDOWN screenshot 5" width="440"> |
 
-| Screenshot 4 | Screenshot 5 |
-|:---:|:---:|
-| ![LINKDOWN screenshot 4](docs/screenshots/screenshots-4.png) | ![LINKDOWN screenshot 5](docs/screenshots/screenshots-5.png) |
+---
 
-## 🧰 Requirements
+## ✨ Features
 
--   Windows 10 or later
--   A Python version supported by the installed PyQt6 release
--   PyQt6
--   yt-dlp
--   FFmpeg (optional; useful for merging separate audio/video streams)
+| Feature | Details |
+|---|---|
+| **Supported sources** | Supported YouTube videos, Shorts and playlists; supported Instagram and Pinterest media; supported direct image, video and file URLs |
+| **Download type** | Video or audio-only modes where available |
+| **Video quality** | Automatic selection and maximum-height choices supported by the source |
+| **Progress display** | Progress percentage, speed and ETA when available |
+| **Download management** | Download controls, status messages and activity logs |
+| **Output location** | Choose the folder where downloaded files are saved |
+| **Direct downloads** | Handles supported direct media/file links; resume depends on server support |
+| **FFmpeg support** | Optional FFmpeg detection for merging separate audio/video streams |
+| **Interface** | Dark HUD-inspired panels, neon-red accents and a live speed display |
 
-## 🚀 Installation
+### Source compatibility notes
 
-### 1. Get the project
+- A website may change its page structure or access rules, which can temporarily break extraction.
+- Private, restricted, region-limited or login-protected content may not be available.
+- Instagram posts may require authorised login cookies in some cases.
+- Pinterest fallback extraction may not work for every pin.
+- Available formats and quality depend on the source.
+- LINKDOWN does not bypass access controls or grant permission to save someone else's content.
 
-``` powershell
+---
+
+## 🧩 Technology stack
+
+| Technology | Purpose |
+|---|---|
+| **Python** | Application logic |
+| **PyQt6** | Desktop interface and UI components |
+| **yt-dlp** | Supported website media extraction |
+| **FFmpeg** | Optional media merging and processing |
+| **QThread** | Background download work |
+| **urllib / standard library** | URL and direct-file handling |
+| **PyInstaller** | Windows executable packaging |
+
+---
+
+## 🖥️ System requirements
+
+### Packaged Windows application
+
+- Windows 10 or later.
+- The downloaded `LINKDOWN.exe`.
+- Internet connection for online downloads.
+- FFmpeg only when a selected format/workflow needs media merging and it is not otherwise bundled or available.
+
+### Running from source
+
+- Windows 10 or later (other platforms are not the primary target).
+- Python 3.x compatible with the installed PyQt6 release.
+- PyQt6.
+- yt-dlp.
+- FFmpeg is optional.
+
+---
+
+## 🚀 Run from source
+
+### 1. Clone the repository
+
+```powershell
 git clone https://github.com/erenyeager94/LINKDOWN.git
 cd LINKDOWN
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create a virtual environment
 
-``` powershell
+```powershell
 py -m venv .venv
+```
+
+### 3. Activate it
+
+```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
 If PowerShell blocks activation, use Command Prompt:
 
-``` bat
+```bat
 .venv\Scripts\activate.bat
 ```
 
-### 3. Install dependencies
+### 4. Install the core application packages
 
-If the repository contains a maintained `requirements.txt`:
-
-``` powershell
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-Otherwise, install the core packages:
-
-``` powershell
+```powershell
 python -m pip install --upgrade pip
 python -m pip install PyQt6 yt-dlp
 ```
 
-## ▶️ Usage
+### 5. Start LINKDOWN
 
-Run the application from the project folder:
-
-``` powershell
+```powershell
 python LINKDOWN.py
 ```
 
-Paste a supported URL into the application, choose the available
-download options and output folder, then start the download.
+> **Dependency note:** The repository's `requirements.txt` currently contains a broader pinned Python environment, including packages used by other experiments/projects. For a clean LINKDOWN-only environment, install the core packages shown above. If you intentionally need the complete pinned environment, use `python -m pip install -r requirements.txt`.
 
-## 🎬 FFmpeg (optional)
+---
 
-FFmpeg may be needed when a selected format requires separate audio and
-video streams to be merged.
+## 📦 Build the Windows EXE
 
-1.  Install FFmpeg using a trusted distribution.
-2.  Make `ffmpeg.exe` available on your system `PATH`, or place it where
-    the application expects it.
-3.  Restart LINKDOWN and test a permitted download.
+The project can be packaged with PyInstaller. The following command creates a **single-file** executable.
 
-Without FFmpeg, some formats may not be merged into a single output
-file.
+### 1. Install build tools
 
-## 📦 Build for Windows
-
-You can package LINKDOWN with PyInstaller. First install it:
-
-``` powershell
-python -m pip install pyinstaller
+```powershell
+python -m pip install --upgrade pip
+python -m pip install PyQt6 yt-dlp pyinstaller
 ```
 
-A **single-file** Windows build (the recipient does not need a separate `_internal` folder) can be created with:
+### 2. Confirm the project files
 
-``` powershell
+Keep these files in the project folder:
+
+```text
+LINKDOWN/
+├── LINKDOWN.py
+├── LINKDOWN.ico
+├── README.md
+├── requirements.txt
+└── docs/
+    └── screenshots/
+```
+
+The icon option assumes `LINKDOWN.ico` is present beside `LINKDOWN.py`. If you do not have the icon file, remove the `--icon="LINKDOWN.ico"` part of the command.
+
+### 3. Build
+
+```powershell
 python -m PyInstaller --noconfirm --clean --onefile --windowed --name LINKDOWN --icon="LINKDOWN.ico" --collect-all yt_dlp LINKDOWN.py
 ```
 
-The output is:
+### 4. Find the output
 
-``` text
+```text
 dist/
 └── LINKDOWN.exe
 ```
 
-PyInstaller extracts bundled files to a temporary location while the app runs. Test the EXE on another Windows PC before sharing it. Optional external tools such as FFmpeg may still need to be installed or bundled separately.
+Share the generated `dist\LINKDOWN.exe` file. With `--onefile`, you do not need to send a separate PyInstaller `_internal` folder.
 
-Test the packaged application on a separate or clean Windows environment
-before sharing it. Confirm that fonts, icons, FFmpeg and any other
-external resources required by your code are included or available.
+> **Packaging note:** PyInstaller one-file apps extract bundled components to a temporary location while running. Optional external programs such as FFmpeg may still need to be installed or placed where the application can detect them. Always test the EXE on another Windows PC before distributing it.
 
-## 🔧 Troubleshooting
+---
 
-```{=html}
+## 🎬 FFmpeg (optional)
+
+FFmpeg can be useful when a selected format provides separate audio and video streams that need to be merged.
+
+LINKDOWN checks whether FFmpeg is available on the system `PATH` or as an `ffmpeg.exe` beside the application runtime.
+
+If a download cannot be merged:
+
+1. Install FFmpeg from a trusted source.
+2. Make sure `ffmpeg.exe` is available on your system `PATH`, or place it in a location LINKDOWN can detect.
+3. Restart LINKDOWN and retry a permitted download.
+
+Without FFmpeg, some formats may not be combined into one output file.
+
+---
+
+## 🍪 Cookies and account access
+
+Some supported sources may require an authorised account session. The application may attempt to use a local `cookies.txt` file for certain workflows.
+
+- Only use cookies from an account you own or are authorised to use.
+- Never upload cookies, browser databases, passwords or session tokens to GitHub.
+- Do not send your cookies file to other people.
+- If a cookie or token is accidentally published, revoke the session and replace the exposed credential.
+
+A cookies file is sensitive authentication data. Treat it like a password.
+
+---
+
+## 🗂️ Repository structure
+
+The main project files are organised like this:
+
+```text
+LINKDOWN/
+│
+├── LINKDOWN.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+└── docs/
+    └── screenshots/
+        ├── screenshots-1.png
+        ├── screenshots-2.png
+        ├── screenshots-3.png
+        ├── screenshots-4.png
+        └── screenshots-5.png
+```
+
+Build outputs such as `build/`, `dist/` and PyInstaller spec files are excluded from normal Git tracking by `.gitignore`. The compiled Windows application is distributed through GitHub Releases.
+
+---
+
+## ❓ Troubleshooting
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}"yt-dlp missing in this runtime"`</strong>`{=html}
-```{=html}
-</summary>
-```
-Install or update yt-dlp in the same Python environment used to run
-LINKDOWN:
+<summary><strong>LINKDOWN says yt-dlp is missing</strong></summary>
 
-``` powershell
+Install or update yt-dlp in the same Python environment used to run LINKDOWN:
+
+```powershell
 python -m pip install --upgrade yt-dlp
 ```
 
-```{=html}
+If using the packaged EXE, check that you are running the latest release and that the application files have not been quarantined or removed by security software.
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}Audio and video are not merged`</strong>`{=html}
-```{=html}
-</summary>
-```
-Install FFmpeg and ensure `ffmpeg.exe` is available on `PATH` or in the
-location expected by the application.
+<summary><strong>Instagram content is not downloading</strong></summary>
 
-```{=html}
+Some Instagram posts require an authorised login session. Public content may work without cookies, but availability varies. Never share your login cookies or session data.
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}A platform URL is not working`</strong>`{=html}
-```{=html}
-</summary>
-```
-Update yt-dlp and retry:
+<summary><strong>Pinterest link is not working</strong></summary>
 
-``` powershell
-python -m pip install --upgrade yt-dlp
-```
+Short links, removed pins, restricted content and website changes can prevent extraction. Try a valid public pin URL and update yt-dlp when running from source.
 
-Some content may require account access or may be unavailable to the
-extractor. Only use an account session you are authorised to use.
-
-```{=html}
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}Download appears complete but a file is
-missing`</strong>`{=html}
-```{=html}
-</summary>
-```
-Check the application log and selected output folder. Playlist metadata
-and progress information are not always available or exact.
+<summary><strong>Audio and video are not merged</strong></summary>
 
-```{=html}
+Install FFmpeg and ensure that `ffmpeg.exe` is available on `PATH` or in a location LINKDOWN checks. Restart the application after changing the setup.
+
 </details>
-```
-## 🔒 Privacy & safe handling
 
--   Never commit `cookies.txt`, browser cookie databases, login tokens,
-    passwords or `.env` files.
--   Do not publish personal download history or private output files.
--   Do not share browser session data.
--   If a secret is accidentally pushed to a public repository, revoke or
-    rotate it; deleting it in a later commit does not remove it from Git
-    history.
+<details>
+<summary><strong>A selected quality is unavailable</strong></summary>
 
-## 🧱 Technology
+The source decides which formats are available. Try automatic quality or a lower maximum resolution.
 
-`Python` · `PyQt6` · `yt-dlp` · `FFmpeg` (optional) · `urllib` ·
-`QThread` · `PyInstaller`
+</details>
+
+<details>
+<summary><strong>The EXE does not open on another PC</strong></summary>
+
+Test the EXE on a clean Windows PC, check Windows security/quarantine notifications, and confirm that any optional external dependency required by your selected workflow is available. Unsigned applications may show a Windows security warning.
+
+</details>
+
+<details>
+<summary><strong>Download appears complete but I cannot find the file</strong></summary>
+
+Check the selected output folder and the activity log. Confirm that the download finished successfully and that the file was not moved by another application.
+
+</details>
+
+---
+
+## 🔐 Privacy, copyright and responsible use
+
+LINKDOWN is a download utility, not a permission system.
+
+- Download only content you own, have permission to download, or are legally entitled to save.
+- Respect copyright, privacy, website terms and access restrictions.
+- Do not use the application to access private content without permission.
+- Do not publish personal download history or private media.
+- Keep cookies, tokens, passwords and other credentials out of source control.
+- Website support is subject to change and is not guaranteed.
+
+---
 
 ## 📄 License
 
-No license has been selected for this repository yet. Until a license is
-added, others should not assume they have permission to copy, modify or
-redistribute the project.
+No open-source license has been selected for this repository yet. Until a license is added, do not assume that others have permission to copy, modify, redistribute or commercially use this project.
 
-Before choosing a license, make sure you also have permission to
-redistribute any bundled fonts, icons and other assets.
+Any future license choice should also account for third-party libraries, fonts, icons and other bundled assets.
 
-------------------------------------------------------------------------
+---
 
-::: {align="center"}
-**LINKDOWN**\
-*Built for a cleaner download workflow.*
+## 🧭 Releases and updates
 
-`<sub>`{=html}Created by
-`<a href="https://github.com/erenyeager94">`{=html}erenyeager94`</a>`{=html}`</sub>`{=html}
-:::
+- **Latest Windows release:** [LINKDOWN Releases](https://github.com/erenyeager94/LINKDOWN/releases/latest)
+- **All versions:** [Release history](https://github.com/erenyeager94/LINKDOWN/releases)
+- **Source code:** [GitHub repository](https://github.com/erenyeager94/LINKDOWN)
+
+---
+
+<div align="center">
+
+## 🔻 LINKDOWN
+
+**A cleaner workspace for supported media downloads.**
+
+Built with Python · PyQt6 · yt-dlp
+
+[⬇️ Download LINKDOWN](https://github.com/erenyeager94/LINKDOWN/releases/latest) · [⭐ View Repository](https://github.com/erenyeager94/LINKDOWN)
+
+<sub>Created by <a href="https://github.com/erenyeager94">erenyeager94</a></sub>
+
+</div>
