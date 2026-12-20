@@ -21,6 +21,16 @@
 
 ------------------------------------------------------------------------
 
+## ⬇️ Download for Windows
+
+**Want to use LINKDOWN without installing Python?** Download the ready-to-run Windows application:
+
+[**Download LINKDOWN v1.0.0 (Windows EXE)**](https://github.com/erenyeager94/LINKDOWN/releases/latest)
+
+[View all releases](https://github.com/erenyeager94/LINKDOWN/releases)
+
+The green **Code → Download ZIP** option downloads the project source code, not the ready-to-run application. For the app, use the Release link above.
+
 ## ✦ About
 
 **LINKDOWN** is a Windows desktop application built with **Python** and
@@ -76,21 +86,19 @@ working when a website changes.*
 
 ## 🖥️ Screenshots
 
-Add screenshots of your actual application to `docs/screenshots/` and
-then uncomment or update the image paths below.
-
-```{=html}
-<!--
 <div align="center">
-  <img src="docs/screenshots/main-window.png" alt="LINKDOWN main window" width="850">
-  <p><em>Main dashboard</em></p>
+  <img src="docs/screenshots/screenshots-1.png" alt="LINKDOWN main application window" width="850">
+  <p><em>LINKDOWN main interface</em></p>
 </div>
 
-| Download controls | Progress and activity |
+| Screenshot 2 | Screenshot 3 |
 |:---:|:---:|
-| ![Download controls](docs/screenshots/download-controls.png) | ![Progress view](docs/screenshots/progress-view.png) |
--->
-```
+| ![LINKDOWN screenshot 2](docs/screenshots/screenshots-2.png) | ![LINKDOWN screenshot 3](docs/screenshots/screenshots-3.png) |
+
+| Screenshot 4 | Screenshot 5 |
+|:---:|:---:|
+| ![LINKDOWN screenshot 4](docs/screenshots/screenshots-4.png) | ![LINKDOWN screenshot 5](docs/screenshots/screenshots-5.png) |
+
 ## 🧰 Requirements
 
 -   Windows 10 or later
@@ -169,20 +177,20 @@ You can package LINKDOWN with PyInstaller. First install it:
 python -m pip install pyinstaller
 ```
 
-A starting **one-folder** build command is:
+A **single-file** Windows build (the recipient does not need a separate `_internal` folder) can be created with:
 
 ``` powershell
-pyinstaller --noconfirm --clean --windowed --onedir --name LINKDOWN --collect-all yt_dlp LINKDOWN.py
+python -m PyInstaller --noconfirm --clean --onefile --windowed --name LINKDOWN --icon="LINKDOWN.ico" --collect-all yt_dlp LINKDOWN.py
 ```
 
-The output is normally created under:
+The output is:
 
 ``` text
 dist/
-└── LINKDOWN/
-    ├── LINKDOWN.exe
-    └── supporting files...
+└── LINKDOWN.exe
 ```
+
+PyInstaller extracts bundled files to a temporary location while the app runs. Test the EXE on another Windows PC before sharing it. Optional external tools such as FFmpeg may still need to be installed or bundled separately.
 
 Test the packaged application on a separate or clean Windows environment
 before sharing it. Confirm that fonts, icons, FFmpeg and any other
